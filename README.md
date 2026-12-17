@@ -7,16 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ganesh-prasad09" target="_blank">
+  <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="https://www.youtube.com/channel/UC_GZnzpYXeP24lP1b_sgPug" target="_blank">
+  <a href="https://youtube.com" target="_blank">
     <img src="https://shields.io" alt="YouTube" />
   </a>
-  <a href="https://www.instagram.com/_ganesh_p09/" target="_blank">
+  <a href="https://instagram.com" target="_blank">
     <img src="https://shields.io" alt="Instagram" />
   </a>
-  <a href="mailto:gp22581739@gmail.com">
+  <a href="mailto:your-email@example.com">
     <img src="https://shields.io" alt="Email" />
   </a>
   <img src="https://komarev.com" alt="Profile Views" />
@@ -29,7 +29,6 @@
 - 💻 Building scalable web applications with **MERN Stack, Java, and SQL**
 - 🔐 Interested in **Backend Architecture & Cybersecurity**
 - ☁️ **Salesforce Certified Associate** | HackerRank Certified in **Java & SQL**
-- 🎥 Sharing tech & coding tutorials on [YouTube](https://www.youtube.com/playlist?list=PLFKSskMOGy_sdf5j2Ue7CRKTBp6AyjmP3)
 
 ---
 
@@ -45,22 +44,25 @@
   <img src="https://shields.io" alt="MongoDB" />
   <img src="https://shields.io" alt="MySQL" />
   <img src="https://shields.io" alt="Tailwind CSS" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="Salesforce" />
 </p>
 
 ---
 
 ### 🚀 Featured Projects
 
-<details>
-  <summary><b>🩸 Blood4U — Blood Donor & Emergency Request Finder</b></summary>
-  <br />
-  Connects blood donors with patients in urgent need through location and blood-group filtering using REST APIs and JWT authentication.
-</details>
-
 <details open>
   <summary><b>🏠 HomeHive — Real Estate & Property Listing Platform</b></summary>
   <br />
   Full-stack MERN web application for browsing, listing, and managing rental and residential properties with a responsive Tailwind CSS UI.
+</details>
+
+<details>
+  <summary><b>🩸 Blood4U — Blood Donor & Emergency Request Finder</b></summary>
+  <br />
+  Connects blood donors with patients in urgent need through location and blood-group filtering using REST APIs and JWT authentication.
 </details>
 
 ---
@@ -73,5 +75,5 @@
 </p>
 
 <p align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
