@@ -1,10 +1,14 @@
-from pathlib import Path
+<h1 align="center">
+  Hey there! 👋 I'm Ganesh Prasad
+</h1>
 
-content = """# 👋 Hey, I'm Ganesh Prasad
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Development+Enthusiast;Java+%7C+SQL+%7C+JavaScript" alt="Typing SVG" />
+</p>
 
-### Full Stack Developer | MERN Stack | Backend Development
-
-I'm a B.E. Information Technology graduate from **IET-DAVV, Indore**, passionate about building modern, responsive, and user-friendly web applications.
+<p align="center">
+  <b>Full-Stack Developer | MERN Stack | Java | SQL | Backend Enthusiast 🚀</b>
+</p>
 
 <p align="center">
   <a href="https://ganeshprasad9423.vercel.app">
@@ -21,41 +25,49 @@ I'm a B.E. Information Technology graduate from **IET-DAVV, Indore**, passionate
   </a>
 </p>
 
----
-
-### 👨‍💻 About Me
-
-- 🎓 B.E. in Information Technology — IET-DAVV, Indore.
-- 💻 Interested in Full Stack and Backend Development.
-- 🚀 Building applications using the MERN Stack.
-- 🔐 Interested in Cybersecurity and Ethical Hacking.
-- ☁️ Salesforce Certified Platform Foundations.
-- 📚 Always learning and improving my development skills.
-
-### 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,mysql,java,git,github,postman,vscode" alt="Technical Skills" />
-</p>
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ganesh2394&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh2394&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ganesh2394&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://komarev.com/ghpvc/?username=ganesh2394&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting my profile! Let's connect and build something amazing. 🚀</b>
-</p>
-"""
+## 👨‍💻 About Me
 
-path = Path("/mnt/data/README.md")
-path.write_text(content, encoding="utf-8")
-print(f"Created: {path}")
+- 🎓 B.E. in Information Technology from **IET-DAVV, Indore**
+- 💻 Building web applications using **MERN Stack**
+- 🚀 Interested in **Backend Development, REST APIs & System Architecture**
+- 🔐 Interested in **Cybersecurity & Ethical Hacking**
+- ☁️ Salesforce Certified Associate
+- 💡 Always learning new technologies and improving my problem-solving skills.
+- 🎯 Focused on building scalable, secure, and user-friendly applications.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,materialui" alt="Frontend Skills" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java" alt="Backend Skills" />
+</p>
+
+### Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vscode" alt="Database and Tools" />
+</p>
+
+---
+
+
+<h3 align="center">💬 Let's Connect and Build Something Amazing!</h3>
+<p align="center">
+  <b>Thanks for visiting my profile! 😊</b>
+</p>
