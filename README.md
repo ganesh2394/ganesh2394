@@ -11,6 +11,9 @@
 </p>
 
 <p align="center">
+  <a href="https://ganeshprasad9423.vercel.app" target="_blank">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/ganesh-prasad09/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -21,6 +24,7 @@
     <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
 </p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ganesh2394&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
