@@ -25,7 +25,6 @@
   </a>
 </p>
 
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ganesh2394&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
@@ -35,75 +34,22 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.E. in Information Technology from **IET-DAVV, Indore**
-- 💻 Building web applications using **MERN Stack**
+- 💻 Building scalable web applications using **MERN Stack**
 - 🚀 Interested in **Backend Development, REST APIs & System Architecture**
-- 🔐 Interested in **Cybersecurity & Ethical Hacking**
-- ☁️ Salesforce Certified Associate
-- 💡 Always learning new technologies and improving my problem-solving skills.
-- 🎯 Focused on building scalable, secure, and user-friendly applications.
+- ☁️ **Salesforce Certified Associate**
+- 🎯 Focused on building secure, clean, and user-friendly applications
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,materialui" alt="Frontend Skills" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,java" alt="Backend Skills" />
-</p>
-
-### Database & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vscode" alt="Database and Tools" />
+<p align="center">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
-
-### 🏠 HomeHive – Real Estate & Property Listing Platform
-
-A full-stack MERN application designed for browsing, listing, and managing rental and residential properties.
-
-- Developed using React.js, Node.js, Express.js, and MongoDB.
-- Responsive user interface with Tailwind CSS.
-- Property listing and management functionality.
-- REST API integration.
-
-### 🩸 Blood4U – Blood Donor & Emergency Request Finder
-
-A platform that connects blood donors with patients during emergencies.
-
-- Developed using MERN Stack.
-- Blood group and location-based donor filtering.
-- REST API integration.
-- JWT-based authentication.
-
----
-
-## 📊 GitHub Statistics
-
+<h3 align="center">💬 Let's Connect and Build Something Amazing!</h3>
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ganesh2394&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=
-ganesh2394&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ganesh2394&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  ### 💬 Let's Connect and Build Something Amazing!
   <b>Thanks for visiting my profile! 😊</b>
 </p>
-
