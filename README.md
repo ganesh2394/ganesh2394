@@ -1,55 +1,32 @@
-<h1 align="center">
-  Hey there! 👋 I'm Ganesh Prasad
-</h1>
+# 👋 Hey, I'm Ganesh Prasad
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Development+Enthusiast;Java+%7C+SQL+%7C+JavaScript" alt="Typing SVG" />
-</p>
+### Full Stack Developer | MERN Stack | Backend Development
 
-<p align="center">
-  <b>Full-Stack Developer | MERN Stack | Java | SQL | Backend Enthusiast 🚀</b>
-</p>
+I'm a B.E. Information Technology graduate from **IET-DAVV, Indore**, passionate about building modern, responsive, and user-friendly web applications.
 
-<p align="center">
-  <a href="https://ganeshprasad9423.vercel.app" target="_blank">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ganesh-prasad09/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/ganesh2394" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.youtube.com/@mylearninghub-is5jj" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ganesh2394&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
+\<p align="center">   \<a href="[https://ganeshprasad9423.vercel.app](https://ganeshprasad9423.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0EA5E9?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/ganesh-prasad09/](https://www.linkedin.com/in/ganesh-prasad09/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/ganesh2394](https://github.com/ganesh2394)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.youtube.com/@mylearninghub-is5jj](https://www.youtube.com/@mylearninghub-is5jj)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />   \</a> \</p>
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me
 
-- 🎓 B.E. in Information Technology from **IET-DAVV, Indore**
-- 💻 Building scalable web applications using **MERN Stack**
-- 🚀 Interested in **Backend Development, REST APIs & System Architecture**
-- ☁️ **Salesforce Certified Associate**
-- 🎯 Focused on building secure, clean, and user-friendly applications
+- 🎓 B.E. in Information Technology — IET-DAVV, Indore.
+- 💻 Interested in Full Stack and Backend Development.
+- 🚀 Building applications using the MERN Stack.
+- 🔐 Interested in Cybersecurity and Ethical Hacking.
+- ☁️ Salesforce Certified Platform Foundations.
+- 📚 Always learning and improving my development skills.
+
+### 🛠️ Technical Skills
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,mysql,java,git,github,postman,vscode](https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,mysql,java,git,github,postman,vscode)" alt="Technical Skills" /> \</p>
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ganesh2394&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ganesh2394\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh2394&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh2394\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ganesh2394&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ganesh2394\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
-## 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
-</p>
-
----
-
-<h3 align="center">💬 Let's Connect and Build Something Amazing!</h3>
-<p align="center">
-  <b>Thanks for visiting my profile! 😊</b>
-</p>
+\<p align="center">   \<b>Thanks for visiting my profile! Let's connect and build something amazing. 🚀\</b> \</p>
